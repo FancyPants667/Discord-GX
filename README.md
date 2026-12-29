@@ -37,20 +37,18 @@ The goal is to make Discord GX more polished, consistent and reliable with every
 
 ## 📸 Preview
 
-*Screenshots and previews will be added here as the project evolves.*
+
+<img width="958" height="560" alt="Capture d’écran 2026-12-29 192424" src="https://github.com/user-attachments/assets/6854f498-7425-4089-bca8-dc861c4e01ea" />
+<img width="786" height="477" alt="Capture d’écran 2026-12-29 192703" src="https://github.com/user-attachments/assets/c288755b-e9a4-4674-afcd-bd34a67b1d25" />
+
 
 ## 📥 Installation
 
 1. Install [Vencord](https://vencord.dev/) if you haven't already.
 2. Open Discord's **User Settings**.
 3. Navigate to **Vencord → Themes**.
-4. Enable theme links and add the following URL:
-
-```css
-https://raw.githubusercontent.com/FancyPants667/Discord-GX/main/Discord-GX.theme.css
-```
-
-*Make sure the URL matches the actual CSS filename and repository branch.*
+4. Download here Discord GX.css.
+5. Drag it to your folder.
 
 ## 🔗 Links
 
